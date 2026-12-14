@@ -58,6 +58,8 @@ def create_accounts():
 ######################################################################
 # LIST / READ / UPDATE / DELETE ACCOUNTS
 ######################################################################
+
+
 @app.route("/accounts", methods=["GET"])
 def list_accounts():
     """List all Accounts"""
